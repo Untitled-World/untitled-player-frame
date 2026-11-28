@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-player-frame",
+  "kind": "player_frame",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-player-frame/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-player-frame/",
+  "status": "ready"
+}
